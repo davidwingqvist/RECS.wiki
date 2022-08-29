@@ -7,7 +7,9 @@ As a small example, here's how to create a component and add it to a new entity.
 {
 
 recs::recs_registry base;
+
 auto Entity = base.CreateEntity();
+
 base.AddComponent<THE STRUCTURE HERE>(Entity);
 
 }
