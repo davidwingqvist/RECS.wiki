@@ -1,1 +1,1 @@
-Test
+In this Wiki page you can find information about the RECS library and its different functions.
