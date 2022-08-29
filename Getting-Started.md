@@ -10,7 +10,7 @@ recs::recs_registry base;
 
 auto Entity = base.CreateEntity();
 
-base.AddComponent<THE STRUCTURE HERE>(Entity);
+base.AddComponent<THESTRUCTUREHERE>(Entity);
 
 }
 
